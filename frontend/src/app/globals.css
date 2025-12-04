@@ -1,0 +1,311 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 8-bit Pixel Art Design System */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Courier New', monospace;
+  background-color: #000000;
+  color: #FFFFFF;
+  image-rendering: pixelated;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges;
+  -webkit-font-smoothing: none;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Pixel border utility */
+.pixel-border {
+  border: 4px solid #000000;
+  box-shadow: 4px 4px 0px 0px #000000;
+}
+
+.pixel-border-inset {
+  border: 4px solid #000000;
+  box-shadow: inset 4px 4px 0px 0px #000000;
+}
+
+/* Pixel button */
+.pixel-button {
+  background-color: #FFFFFF;
+  color: #000000;
+  border: 4px solid #000000;
+  padding: 12px 24px;
+  font-family: 'Courier New', monospace;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: all 0.1s;
+  box-shadow: 4px 4px 0px 0px #000000;
+}
+
+.pixel-button:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px 0px #000000;
+}
+
+.pixel-button:active {
+  transform: translate(4px, 4px);
+  box-shadow: 0px 0px 0px 0px #000000;
+}
+
+.pixel-button:disabled {
+  background-color: #808080;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: 4px 4px 0px 0px #000000;
+}
+
+/* Pixel input */
+.pixel-input {
+  background-color: #FFFFFF;
+  color: #000000 !important;
+  border: 4px solid #000000;
+  padding: 10px 12px;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  width: 100%;
+  box-shadow: inset 4px 4px 0px 0px #000000;
+  font-weight: bold;
+}
+
+.pixel-input:focus {
+  outline: none;
+  box-shadow: inset 2px 2px 0px 0px #000000;
+  color: #000000 !important;
+}
+
+.pixel-input::placeholder {
+  color: #666666;
+  font-weight: normal;
+}
+
+/* Ensure all input text is black */
+input.pixel-input,
+input[type="text"].pixel-input,
+input[type="number"].pixel-input {
+  color: #000000 !important;
+  -webkit-text-fill-color: #000000 !important;
+}
+
+input.pixel-input::placeholder {
+  color: #666666 !important;
+  -webkit-text-fill-color: #666666 !important;
+}
+
+/* Pixel card */
+.pixel-card {
+  background-color: #FFFFFF;
+  color: #000000;
+  border: 4px solid #000000;
+  padding: 24px;
+  box-shadow: 4px 4px 0px 0px #000000;
+}
+
+/* Pixel select */
+.pixel-select {
+  background-color: #FFFFFF;
+  color: #000000;
+  border: 4px solid #000000;
+  padding: 12px;
+  font-family: 'Courier New', monospace;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: inset 4px 4px 0px 0px #000000;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000000;
+  border: 2px solid #000000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FFFFFF;
+  border: 2px solid #000000;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #808080;
+}
+
+/* Loading animation */
+@keyframes pixel-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.pixel-blink {
+  animation: pixel-blink 1s infinite;
+}
+
+/* Grid pattern background */
+.pixel-grid {
+  background-image: 
+    linear-gradient(#000000 1px, transparent 1px),
+    linear-gradient(90deg, #000000 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Pixel scrollbar for trade history */
+.pixel-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.pixel-scroll::-webkit-scrollbar-track {
+  background: #000000;
+  border: 1px solid #000000;
+}
+
+.pixel-scroll::-webkit-scrollbar-thumb {
+  background: #FFFFFF;
+  border: 1px solid #000000;
+}
+
+.pixel-scroll::-webkit-scrollbar-thumb:hover {
+  background: #808080;
+}
+
+/* Shake animation for token changes */
+@keyframes pixel-shake {
+  0%, 100% { transform: translateX(0); }
+  10%, 30%, 50%, 70%, 90% { transform: translateX(-2px); }
+  20%, 40%, 60%, 80% { transform: translateX(2px); }
+}
+
+.pixel-shake {
+  animation: pixel-shake 0.3s ease-in-out;
+}
+
+/* Pixel grid background */
+.pixel-grid {
+  background-image: 
+    linear-gradient(#000000 1px, transparent 1px),
+    linear-gradient(90deg, #000000 1px, transparent 1px);
+  background-size: 8px 8px;
+  opacity: 0.1;
+}
+
+/* Glow effect for interactive elements */
+@keyframes pixel-glow {
+  0%, 100% { box-shadow: 0 0 5px rgba(255, 255, 255, 0.3); }
+  50% { box-shadow: 0 0 15px rgba(255, 255, 255, 0.6); }
+}
+
+.pixel-glow {
+  animation: pixel-glow 2s ease-in-out infinite;
+}
+
+/* Pulse animation */
+@keyframes pixel-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+}
+
+.pixel-pulse {
+  animation: pixel-pulse 2s ease-in-out infinite;
+}
+
+/* Disco wave animation for amount numbers - very subtle */
+@keyframes disco-wave {
+  0% { 
+    color: #000000;
+    transform: translateY(0px);
+  }
+  25% { 
+    color: #333333;
+    transform: translateY(-0.5px);
+  }
+  50% { 
+    color: #000000;
+    transform: translateY(0px);
+  }
+  75% { 
+    color: #222222;
+    transform: translateY(0.5px);
+  }
+  100% { 
+    color: #000000;
+    transform: translateY(0px);
+  }
+}
+
+.amount-disco {
+  animation: disco-wave 4s ease-in-out infinite;
+}
+
+/* Price impact error animation */
+@keyframes price-impact-wave {
+  0%, 100% { 
+    transform: translateX(0px) scale(1);
+  }
+  25% { 
+    transform: translateX(-2px) scale(1.05);
+  }
+  50% { 
+    transform: translateX(2px) scale(1.1);
+  }
+  75% { 
+    transform: translateX(-1px) scale(1.05);
+  }
+}
+
+.price-impact-error {
+  animation: price-impact-wave 0.5s ease-in-out infinite;
+  color: #ff0000 !important;
+  font-weight: 900;
+}
+
+.price-impact-display {
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.price-impact-error-text {
+  animation: price-impact-wave 0.5s ease-in-out infinite;
+  color: #ff0000 !important;
+  font-weight: 900;
+}
+
+/* Pixel spinner animation */
+@keyframes pixel-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.pixel-spinner {
+  animation: pixel-spin 1s linear infinite;
+  box-sizing: border-box;
+}
+
+/* Network glow effect - subtle disco lights */
+@keyframes network-glow-pulse {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(255, 255, 255, 0.3),
+                0 0 10px rgba(255, 255, 255, 0.2),
+                0 0 15px rgba(255, 255, 255, 0.1);
+  }
+  50% {
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5),
+                0 0 20px rgba(255, 255, 255, 0.3),
+                0 0 30px rgba(255, 255, 255, 0.2);
+  }
+}
+
+.network-glow {
+  animation: network-glow-pulse 2s ease-in-out infinite;
+}
+

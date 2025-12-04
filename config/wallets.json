@@ -1,0 +1,12 @@
+{
+  "ethereum": {
+    "feeRecipient": "0x6bc6b8b030243e923107370dced0b89862910266",
+    "description": "Ethereum fee recipient wallet - receives 0.4% of all swap fees"
+  },
+  "solana": {
+    "feeRecipient": "GfYJZY9YMmusWCa3nEkpbmPCysz7JHxC62D74UJ8h4uL",
+    "description": "Solana fee recipient wallet - receives 0.4% of all swap fees"
+  },
+  "note": "These addresses are used as fee recipients in contract deployments. All swap fees (0.4%) are sent to these wallets."
+}
+
